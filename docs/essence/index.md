@@ -1,17 +1,17 @@
 ---
-title: 精华版 · 50 分钟串起 AI Agent 工程
-description: Stanford CS329Z 精华版：10 讲压缩成 10 张速读卡，用 50 分钟建立 Agent 工程的核心知识骨架。
+title: 精华版 · 95 分钟串起 AI Agent 工程
+description: Stanford CS329Z 精华版：19 讲压缩成 19 张速读卡，用 95 分钟建立 Agent 工程的核心知识骨架。
 pageClass: essence-page essence-home
 outline: [2, 3]
 ---
 
-# 用 50 分钟，搭起 AI Agent 工程的骨架
+# 用 95 分钟，搭起 AI Agent 工程的骨架
 
-<p class="brief-lead">10 讲详细讲义，压缩成 10 张速读卡。每讲保留一个核心判断、一条机制链、两三个易错点；先建立骨架，再按需回到详细讲义填细节。</p>
+<p class="brief-lead">19 讲详细讲义，压缩成 19 张速读卡。每讲保留一个核心判断、一条机制链、两三个易错点；先建立骨架，再按需回到详细讲义填细节。</p>
 
 <div class="brief-actions">
   <a class="brief-btn" href="./lecture-01-intro-agentic-systems">从第 1 讲开始</a>
-  <a class="brief-btn brief-btn--ghost" href="#lectures">先看 10 讲目录</a>
+  <a class="brief-btn brief-btn--ghost" href="#lectures">先看 19 讲目录</a>
 </div>
 
 ## 三条学习路径 {#paths}
@@ -19,7 +19,7 @@ outline: [2, 3]
 | 路径 | 时间 | 读什么 |
 |---|---|---|
 | 面试速通 | 12 分钟 | 只读下面的六个判断与每讲的一句话，先建立索引。 |
-| 主线通读 | 50 分钟 | 按模块顺序读完 10 张速读卡，每张 4–6 分钟。 |
+| 主线通读 | 95 分钟 | 按模块顺序读完 19 张速读卡，每张 4–6 分钟。 |
 | 深入补齐 | 3 小时 | 速读卡 → 对应详细讲义 → 自测题，重点补推导、实验数字与论文出处。 |
 
 ## 一张图：Agent 是系统 {#system}
@@ -58,7 +58,7 @@ outline: [2, 3]
   <div class="claim"><strong>评测是系统设计，不是跑分。</strong><p>任务、环境、停止条件与打分器四件事写清楚，分数才有意义；容器化终端任务与可执行验证器，是可信度的来源。</p></div>
 </div>
 
-## 10 讲速读 {#lectures}
+## 19 讲速读 {#lectures}
 
 <CourseCards module="foundations" />
 

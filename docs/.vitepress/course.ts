@@ -145,6 +145,120 @@ export const courseModules: CourseModule[] = [
         minutes: 5
       }
     ]
+  },
+  {
+    "id": "data",
+    "title": "Agent 数据",
+    "lectures": [
+      {
+        "code": "11",
+        "slug": "lecture-11-agent-data",
+        "sidebar": "11 · Agent 数据从哪里来",
+        "topic": "What Data Do Agents Need?",
+        "title": "Agent 数据从哪里来",
+        "oneLiner": "数据应覆盖任务、环境、轨迹和反馈，并在采集前确定它将用于训练还是评测。",
+        "minutes": 5,
+        "slides": true
+      },
+      {
+        "code": "12",
+        "slug": "lecture-12-data-quality",
+        "sidebar": "12 · 数据选择与质量",
+        "topic": "Data Selection & Quality",
+        "title": "数据选择与质量",
+        "oneLiner": "先判断任务是否值得训练，再判断哪条轨迹值得模仿。",
+        "minutes": 5,
+        "slides": true
+      }
+    ]
+  },
+  {
+    "id": "evaluation",
+    "title": "评测与基础设施",
+    "lectures": [
+      {
+        "code": "13",
+        "slug": "lecture-13-benchmark-design",
+        "sidebar": "13 · 评测基础与基准设计",
+        "topic": "Evaluation Fundamentals & Benchmark Design",
+        "title": "评测基础与基准设计",
+        "oneLiner": "可解释的 Agent 基准要明确请求、环境、停止条件和评分器。",
+        "minutes": 5,
+        "slides": true
+      },
+      {
+        "code": "15",
+        "slug": "lecture-15-evaluation-infrastructure",
+        "sidebar": "15 · LLM 裁判与评测基础设施",
+        "topic": "LLM-as-Judge & Evaluation Infrastructure",
+        "title": "LLM 裁判与评测基础设施",
+        "oneLiner": "让评分标准可检查，用人工样本校准裁判，并报告重复试验的稳定性。",
+        "minutes": 5,
+        "slides": true
+      }
+    ]
+  },
+  {
+    "id": "deployment",
+    "title": "安全与应用",
+    "lectures": [
+      {
+        "code": "17",
+        "slug": "lecture-17-agent-safety",
+        "sidebar": "17 · Agent 安全与护栏",
+        "topic": "Agent Safety & Guardrails",
+        "title": "Agent 安全与护栏",
+        "oneLiner": "把安全要求落实到权限、审批、数据边界和执行证据。",
+        "minutes": 5,
+        "slides": true
+      },
+      {
+        "code": "18",
+        "slug": "lecture-18-coding-agents",
+        "sidebar": "18 · Coding 与软件工程 Agent",
+        "topic": "Coding & Software Agents",
+        "title": "Coding 与软件工程 Agent",
+        "oneLiner": "软件工程 Agent 的表现由模型、工具接口、反馈循环与评测环境共同决定。",
+        "minutes": 5,
+        "slides": true
+      },
+      {
+        "code": "19",
+        "slug": "lecture-19-proactive-agents",
+        "sidebar": "19 · 主动型 Agent",
+        "topic": "Proactive Agents",
+        "title": "主动型 Agent",
+        "oneLiner": "同时评估主动帮助的时机、内容与隐私成本。",
+        "minutes": 5,
+        "slides": true
+      }
+    ]
+  },
+  {
+    "id": "guest-recordings",
+    "title": "客座录像导读",
+    "lectures": [
+      {
+        "code": "14",
+        "slug": "lecture-14-andrew-ng",
+        "sidebar": "14 · 吴恩达谈 Agent 工程",
+        "topic": "Fireside Chat with Andrew Ng",
+        "title": "吴恩达谈 Agent 工程",
+        "oneLiner": "先做出能观察失败的原型，再用误差分析决定工程投入。",
+        "minutes": 5,
+        "slides": false
+      },
+      {
+        "code": "16",
+        "slug": "lecture-16-swe-bench",
+        "sidebar": "16 · SWE-bench 如何做出来",
+        "topic": "Guest Lecture: SWE-bench",
+        "title": "SWE-bench 如何做出来",
+        "oneLiner": "仓库级代码任务可以从真实问题抽取，但可复现环境和可信验证需要额外投入。",
+        "minutes": 5,
+        "slides": false
+      }
+    ]
   }
 ]
 
@@ -161,7 +275,7 @@ export const notesSidebar = courseModules.map((module) => ({
 export const essenceSidebar = [
   {
     text: '开始',
-    items: [{ text: '总览 · 50 分钟路线', link: '/essence/' }]
+    items: [{ text: '总览 · 95 分钟路线', link: '/essence/' }]
   },
   ...courseModules.map((module) => ({
     text: module.title,
