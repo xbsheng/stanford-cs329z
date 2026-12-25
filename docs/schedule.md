@@ -9,49 +9,53 @@ outline: [2, 3]
 
 Stanford CS329Z《Engineering AI Agents》，2026 年秋季。每周一、周三 13:30–14:50，Skilling Auditorium。下表按官方 [课程主页](https://cs329z.stanford.edu/) 的 schedule 整理，并标注中文讲义与 slides 的对应关系。
 
-> 课程仍在进行中；第 1–10 讲已发布 slides，因此已整理为详细讲义。其余讲次发布后会陆续补齐。
+> 核对日期：2026-12-20。以下按官网课表日期排列，讲次沿用官网课件文件编号。11 月 9 日与 11 月 16 日为录像导读，12 月 9 日为官网排定的项目展示。
 
 ## 讲次总览 {#lectures}
 
 | 讲 | 周次 | 日期 | 主题 | 材料 |
 |---|---|---|---|---|
-| [1](notes/lecture-01-intro-agentic-systems) | 1 | Wed Sep 23 | Foundations & Landscape · Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) |
-| [2](notes/lecture-02-llms-for-builders) | 2 | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) |
-| [3](notes/lecture-03-rag) | 2 | Wed Sep 30 | Building Blocks · Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) |
-| [4](notes/lecture-04-tool-use) | 3 | Mon Oct 5 | Tool Use & Function Calling | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) |
-| [5](notes/lecture-05-frameworks) | 3 | Wed Oct 7 | Frameworks & Agent Design · Frameworks & Orchestration | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) |
-| [6](notes/lecture-06-design-patterns) | 4 | Mon Oct 12 | Agent Design Patterns & Scaffolds | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) |
-| [7](notes/lecture-07-memory) | 4 | Wed Oct 14 | Memory & Multi-Agent Systems · Agent Memory Architectures | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) |
-| [8](notes/lecture-08-multi-agent) | 5 | Mon Oct 19 | Multi-Agent Systems | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) |
-| [9](notes/lecture-09-optimization) | 5 | Wed Oct 21 | Optimization · Optimization | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) |
-| [10](notes/lecture-10-terminal-bench) | 6 | Mon Oct 26 | 客座讲座 · Terminal-Bench（Ryan Marten、Alex Shaw） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) |
-| — | 6 | Wed Oct 28 | Data for Agentic Systems · What Data Do Agents Need? | 待发布 |
-| — | 7 | Mon Nov 2 | Data Selection & Quality | 待发布 |
-| — | 7 | Wed Nov 4 | Evaluation · Evaluation Fundamentals & Benchmark Design | 待发布 |
-| — | 8 | Mon Nov 9 | LLM-as-Judge & Evaluation Infrastructure | 待发布 |
-| — | 8 | Wed Nov 11 | Safety · Agent Safety & Guardrails | 待发布 |
-| — | 9 | Mon Nov 16 | 客座讲座（TBA） | 待发布 |
-| — | 9 | Wed Nov 18 | Coding & Software Agents | 待发布 |
-| — | 10 | Mon Nov 23 | 停课 · Thanksgiving Recess | — |
-| — | 10 | Wed Nov 25 | 停课 · Thanksgiving Recess | — |
-| — | 11 | Mon Nov 30 | Proactive Agents | 待发布 |
-| — | 11 | Wed Dec 2 | Open Problems & Final Demos · Frontiers & Open Problems | 待发布 |
-| — | Finals | Dec 7–11 | Final Project Demo Day | — |
+| [1](notes/lecture-01-intro-agentic-systems) | 1 | Wed Sep 23 | Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [录像](https://youtu.be/DGI4vucR71w) |
+| [2](notes/lecture-02-llms-for-builders) | 2 | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) · [录像](https://youtu.be/Vr1NzH8bT44) |
+| [3](notes/lecture-03-rag) | 2 | Wed Sep 30 | Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) · [录像](https://youtu.be/psLc-46GqY0) |
+| [4](notes/lecture-04-tool-use) | 3 | Mon Oct 5 | Tool Use & Function Calling | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) · [录像](https://youtu.be/s0S38lz6O7M) |
+| [5](notes/lecture-05-frameworks) | 3 | Wed Oct 7 | Frameworks & Orchestration | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) · [录像](https://youtu.be/q0Q-Hy8TTps) |
+| [6](notes/lecture-06-design-patterns) | 4 | Mon Oct 12 | Agent Design Patterns & Scaffolds | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) · [录像](https://youtu.be/JC_pLC5EX_w) |
+| [7](notes/lecture-07-memory) | 4 | Wed Oct 14 | Agent Memory Architectures | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) · [录像](https://youtu.be/qh5tP6PBZ6U) |
+| [8](notes/lecture-08-multi-agent) | 5 | Mon Oct 19 | Multi-Agent Systems | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) · [录像](https://youtu.be/TlX_ft_PQIM) |
+| [9](notes/lecture-09-optimization) | 5 | Wed Oct 21 | Optimization | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) · [录像](https://youtu.be/e_m99aR7_3Q) |
+| [10](notes/lecture-10-terminal-bench) | 6 | Mon Oct 26 | Guest Lecture: Terminal-Bench | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) · [录像](https://youtu.be/7GW-9ug2nvw) |
+| [11](notes/lecture-11-agent-data) | 6 | Wed Oct 28 | What Data Do Agents Need? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) · [录像](https://youtu.be/HbgZFwWj4vY) |
+| [12](notes/lecture-12-data-quality) | 7 | Mon Nov 2 | Data Selection & Quality | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) · [录像](https://youtu.be/y2cwbmOy12U) |
+| [13](notes/lecture-13-benchmark-design) | 7 | Wed Nov 4 | Evaluation Fundamentals & Benchmark Design | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) · [录像](https://youtu.be/_iVIugwpiUI) |
+| [14](notes/lecture-14-andrew-ng) | 8 | Mon Nov 9 | Fireside Chat with Andrew Ng | [录像](https://youtu.be/aDHf1r6ZZRA) |
+| [15](notes/lecture-15-evaluation-infrastructure) | 8 | Wed Nov 11 | LLM-as-Judge & Evaluation Infrastructure | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) · [录像](https://youtu.be/J61-q-mk9y0) |
+| [16](notes/lecture-16-swe-bench) | 9 | Mon Nov 16 | Guest Lecture: SWE-bench | [录像](https://youtu.be/heiGKFgvJvk) |
+| [17](notes/lecture-17-agent-safety) | 9 | Wed Nov 18 | Agent Safety & Guardrails | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) · [录像](https://youtu.be/svGRZtwuUs4) |
+| — | 10 | Mon Nov 23 | No Class — Thanksgiving Recess | — |
+| — | 10 | Wed Nov 25 | No Class — Thanksgiving Recess | — |
+| [18](notes/lecture-18-coding-agents) | 11 | Mon Nov 30 | Coding & Software Agents | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) · [录像](https://youtu.be/kx6314HoVPI) |
+| [19](notes/lecture-19-proactive-agents) | 11 | Wed Dec 2 | Proactive Agents | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) · [录像](https://youtu.be/qGPH0rxoBwE) |
+| — | — | Wed Dec 9 | Final Project Demo Day | 课表列出 · 暂无公开材料 |
 
 ## 截止日期 {#deadlines}
 
+时间为太平洋时间，以课程官网为准。
+
 | 周次 | 事项 | 日期 | 时间 |
 |---|---|---|---|
-| 3 | HW1 发布 | Mon Oct 5 | — |
-| 3 | 项目 Proposal 截止 | Fri Oct 9 | 23:59 |
-| 6 | HW2 发布 | Mon Oct 26 | — |
-| 6 | HW1 截止 | Fri Oct 30 | 23:59 |
-| 7 | 中期 Demo 视频截止 | Wed Nov 4 | 23:59 |
-| 7 | 中期报告截止 | Fri Nov 6 | 23:59 |
-| 8 | Paper Video 截止（10–15 分钟） | Fri Nov 13 | 23:59 |
-| 9 | HW2 截止 | Fri Nov 20 | 23:59 |
-| 11 | Paper Video 互评（2 份） | Mon Nov 30 | 23:59 |
-| Finals | 最终报告与系统 Demo | Dec 7–11 | TBA |
+| 3 | [HW1 Released](https://github.com/cs329z/assignment1-harness) | Mon Oct 5 | — |
+| 3 | Project Proposal Due | Fri Oct 9 | 11:59 p.m. |
+| 6 | HW1 Due | Fri Oct 30 | 11:59 p.m. |
+| 6 | [HW2 Released](https://github.com/cs329z/assignment2-harness) | Sun Nov 1 | — |
+| 7 | Midpoint Demo Video Due | Fri Nov 6 | 11:59 p.m. |
+| 7 | Midway Report Due | Fri Nov 6 | 11:59 p.m. |
+| 8 | [Paper Video Due (10–15 min)](https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf) | Fri Nov 13 | 11:59 p.m. |
+| 10 | HW2 Task Submission Due (during Thanksgiving Break) | Mon Nov 23 | 11:59 p.m. |
+| 11 | Paper Video Peer Reviews Due (2 videos) | Mon Nov 30 | 11:59 p.m. |
+| 11 | HW2 Peer Reviews Due (3 tasks) | Sat Dec 5 | 11:59 p.m. |
+| Finals | Final System Demo (Demo Day) | Wed Dec 9 | 3:30–6:30 p.m. |
+| Finals | Final Report Due | Fri Dec 11 | 11:59 p.m. |
 
 ## 课程结构 {#structure}
 

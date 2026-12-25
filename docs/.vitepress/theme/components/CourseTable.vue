@@ -23,7 +23,7 @@ const module = computed(() => courseModules.find((item) => item.id === props.mod
         <tr v-for="lecture in module.lectures" :key="lecture.slug">
           <td>{{ lecture.code }}</td>
           <td>{{ lecture.topic }}</td>
-          <td>{{ lecture.slides ? '有' : '待发布' }}</td>
+          <td>{{ lecture.slides ? '有' : '仅录像' }}</td>
           <td class="course-table__links">
             <a
               :href="withBase(`/notes/${lecture.slug}`)"
