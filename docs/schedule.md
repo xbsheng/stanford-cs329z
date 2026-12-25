@@ -15,16 +15,6 @@ Stanford CS329Z《Engineering AI Agents》，2026 年秋季。每周一、周三
 
 | 讲 | 周次 | 日期 | 主题 | 材料 |
 |---|---|---|---|---|
-| [1](notes/lecture-01-intro-agentic-systems) | 1 | Wed Sep 23 | Foundations & Landscape · Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) |
-| [2](notes/lecture-02-llms-for-builders) | 2 | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) |
-| [3](notes/lecture-03-rag) | 2 | Wed Sep 30 | Building Blocks · Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) |
-| [4](notes/lecture-04-tool-use) | 3 | Mon Oct 5 | Tool Use & Function Calling | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) |
-| [5](notes/lecture-05-frameworks) | 3 | Wed Oct 7 | Frameworks & Agent Design · Frameworks & Orchestration | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) |
-| [6](notes/lecture-06-design-patterns) | 4 | Mon Oct 12 | Agent Design Patterns & Scaffolds | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) |
-| [7](notes/lecture-07-memory) | 4 | Wed Oct 14 | Memory & Multi-Agent Systems · Agent Memory Architectures | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) |
-| [8](notes/lecture-08-multi-agent) | 5 | Mon Oct 19 | Multi-Agent Systems | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) |
-| [9](notes/lecture-09-optimization) | 5 | Wed Oct 21 | Optimization · Optimization | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) |
-| [10](notes/lecture-10-terminal-bench) | 6 | Mon Oct 26 | 客座讲座 · Terminal-Bench（Ryan Marten、Alex Shaw） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) |
 | [1](notes/lecture-01-intro-agentic-systems) | 1 | Wed Sep 23 | Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [录像](https://youtu.be/DGI4vucR71w) |
 | [2](notes/lecture-02-llms-for-builders) | 2 | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) · [录像](https://youtu.be/Vr1NzH8bT44) |
 | [3](notes/lecture-03-rag) | 2 | Wed Sep 30 | Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) · [录像](https://youtu.be/psLc-46GqY0) |
