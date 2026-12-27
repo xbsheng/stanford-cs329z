@@ -1,9 +1,6 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
-import markdownItKatex from '@vscode/markdown-it-katex'
-import katex from 'katex'
+import { katex } from '@mdit/plugin-katex-slim'
 import { essenceSidebar, notesSidebar } from './course'
-
-const katexPlugin = (markdownItKatex as unknown as { default?: unknown }).default ?? markdownItKatex
 
 const siteUrl = process.env.DOCS_URL || 'https://xbsheng.github.io/stanford-cs329z/'
 const base = process.env.DOCS_BASE || '/stanford-cs329z/'
@@ -76,6 +73,15 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        _render(src, env, md) {
+          const html = md.render(src, env)
+          if (env.frontmatter?.search === false) return ''
+
+          // Keep TeX and visible text, but skip the duplicate MathML representation.
+          return html.replace(/<math\b[^>]*>[\s\S]*?<\/math>/g, (math) =>
+            math.match(/<annotation encoding="application\/x-tex">([\s\S]*?)<\/annotation>/)?.[1] ?? math
+          )
+        },
         translations: {
           button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
           modal: {
@@ -119,6 +125,6 @@ export default defineConfig({
   markdown: {
     lineNumbers: true,
     math: false,
-    config: (md) => md.use(katexPlugin as Parameters<typeof md.use>[0], { katex, throwOnError: true, strict: 'ignore' })
+    config: (md) => md.use(katex, { throwOnError: true, strict: 'ignore' })
   }
 })

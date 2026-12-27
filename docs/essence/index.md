@@ -5,6 +5,10 @@ pageClass: essence-page essence-home
 outline: [2, 3]
 ---
 
+<script setup>
+import CourseCards from '../.vitepress/theme/components/CourseCards.vue'
+</script>
+
 # 用 95 分钟，搭起 AI Agent 工程的骨架
 
 <p class="brief-lead">19 讲详细讲义，压缩成 19 张速读卡。每讲保留一个核心判断、一条机制链、两三个易错点；先建立骨架，再按需回到详细讲义填细节。</p>

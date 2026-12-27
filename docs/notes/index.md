@@ -2,6 +2,10 @@
 pageClass: notes-index
 ---
 
+<script setup>
+import CourseTable from '../.vitepress/theme/components/CourseTable.vue'
+</script>
+
 # 课程笔记
 
 本目录按讲次整理 Stanford CS329Z《Engineering AI Agents》的中文详细讲义。内容基于课程公开的 slides 二次整理，保留英文术语，并标注对应页码，方便回看原始课件。
