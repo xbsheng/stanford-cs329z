@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 站内链接、图片引用与 sitemap 检查。
+ * 站内链接、README 课程导航、图片引用与 sitemap 检查。
  *
  * 用法：先 npm run docs:build，再 npm run docs:check
  * 也用于 CI：构建后执行，避免缺图、死链和 sitemap 漂移进入部署。
@@ -117,7 +117,20 @@ if (fs.existsSync(imageDir)) {
   }
 }
 
-// 4. 检查 sitemap
+// 4. 检查 README 课程安排表中的讲义入口
+const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8')
+const schedule = readme.split(/^## /m).find((section) => section.startsWith('课程安排\n'))
+const scheduleRows = schedule?.split('\n') ?? []
+for (const file of noteFiles) {
+  const lecture = path.basename(file).match(/^lecture-(\d+)-/)
+  if (!lecture) continue
+  const expected = `[${Number(lecture[1])}](${rel(file).split(path.sep).join('/')})`
+  if (!scheduleRows.some((line) => line.startsWith(`| ${expected} |`))) {
+    errors.push(`README 课程安排缺少讲义链接：${expected}`)
+  }
+}
+
+// 5. 检查 sitemap
 const sitemapPath = path.join(DIST, 'sitemap.xml')
 if (!fs.existsSync(sitemapPath)) {
   errors.push('缺少 sitemap.xml')
@@ -140,7 +153,7 @@ if (!fs.existsSync(sitemapPath)) {
   console.log(`sitemap：${urls.length} 个 URL`)
 }
 
-// 5. 检查公开静态资源
+// 6. 检查公开静态资源
 for (const asset of ['og-image.png', 'logo.webp', 'logo-nav.png', 'favicon.png']) {
   if (!fs.existsSync(path.join(PUBLIC, asset))) {
     errors.push(`缺少公开资源：docs/public/${asset}`)
@@ -157,7 +170,7 @@ if (fs.existsSync(ogImage)) {
   }
 }
 
-// 6. 输出结果
+// 7. 输出结果
 const imageCount = [...usedImages].filter((image) =>
   fs.existsSync(path.join(PUBLIC, image))
 ).length

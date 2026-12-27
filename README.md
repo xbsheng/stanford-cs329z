@@ -59,16 +59,16 @@
 
 | 讲 | 日期 | 主题 | 材料 |
 |---|---|---|---|
-| 1 | Wed Sep 23 | Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [录像](https://youtu.be/DGI4vucR71w) |
-| 2 | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) · [录像](https://youtu.be/Vr1NzH8bT44) |
-| 3 | Wed Sep 30 | Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) · [录像](https://youtu.be/psLc-46GqY0) |
-| 4 | Mon Oct 5 | Tool Use & Function Calling | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) · [录像](https://youtu.be/s0S38lz6O7M) |
-| 5 | Wed Oct 7 | Frameworks & Orchestration | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) · [录像](https://youtu.be/q0Q-Hy8TTps) |
-| 6 | Mon Oct 12 | Agent Design Patterns & Scaffolds | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) · [录像](https://youtu.be/JC_pLC5EX_w) |
-| 7 | Wed Oct 14 | Agent Memory Architectures | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) · [录像](https://youtu.be/qh5tP6PBZ6U) |
-| 8 | Mon Oct 19 | Multi-Agent Systems | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) · [录像](https://youtu.be/TlX_ft_PQIM) |
-| 9 | Wed Oct 21 | Optimization | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) · [录像](https://youtu.be/e_m99aR7_3Q) |
-| 10 | Mon Oct 26 | Guest Lecture: Terminal-Bench | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) · [录像](https://youtu.be/7GW-9ug2nvw) |
+| [1](docs/notes/lecture-01-intro-agentic-systems.md) | Wed Sep 23 | Introduction — What Are Agentic Systems? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [录像](https://youtu.be/DGI4vucR71w) |
+| [2](docs/notes/lecture-02-llms-for-builders.md) | Mon Sep 28 | LLMs for Builders | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) · [录像](https://youtu.be/Vr1NzH8bT44) |
+| [3](docs/notes/lecture-03-rag.md) | Wed Sep 30 | Retrieval-Augmented Generation (RAG) | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) · [录像](https://youtu.be/psLc-46GqY0) |
+| [4](docs/notes/lecture-04-tool-use.md) | Mon Oct 5 | Tool Use & Function Calling | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) · [录像](https://youtu.be/s0S38lz6O7M) |
+| [5](docs/notes/lecture-05-frameworks.md) | Wed Oct 7 | Frameworks & Orchestration | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) · [录像](https://youtu.be/q0Q-Hy8TTps) |
+| [6](docs/notes/lecture-06-design-patterns.md) | Mon Oct 12 | Agent Design Patterns & Scaffolds | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) · [录像](https://youtu.be/JC_pLC5EX_w) |
+| [7](docs/notes/lecture-07-memory.md) | Wed Oct 14 | Agent Memory Architectures | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) · [录像](https://youtu.be/qh5tP6PBZ6U) |
+| [8](docs/notes/lecture-08-multi-agent.md) | Mon Oct 19 | Multi-Agent Systems | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) · [录像](https://youtu.be/TlX_ft_PQIM) |
+| [9](docs/notes/lecture-09-optimization.md) | Wed Oct 21 | Optimization | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) · [录像](https://youtu.be/e_m99aR7_3Q) |
+| [10](docs/notes/lecture-10-terminal-bench.md) | Mon Oct 26 | Guest Lecture: Terminal-Bench | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) · [录像](https://youtu.be/7GW-9ug2nvw) |
 | [11](docs/notes/lecture-11-agent-data.md) | Wed Oct 28 | What Data Do Agents Need? | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) · [录像](https://youtu.be/HbgZFwWj4vY) |
 | [12](docs/notes/lecture-12-data-quality.md) | Mon Nov 2 | Data Selection & Quality | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) · [录像](https://youtu.be/y2cwbmOy12U) |
 | [13](docs/notes/lecture-13-benchmark-design.md) | Wed Nov 4 | Evaluation Fundamentals & Benchmark Design | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) · [录像](https://youtu.be/_iVIugwpiUI) |
